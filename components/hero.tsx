@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Terminal } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 export function Hero() {
   return (
@@ -49,15 +50,17 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6">
-            <Button size="lg" asChild className="rounded-full px-8 h-12 text-base font-semibold group">
-              <a href="#projects">
+            <Link href="#projects">
+              <Button size="lg" className="rounded-full px-8 h-12 text-base font-semibold group">
                 View My Work
                 <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </a>
-            </Button>
-            <Button variant="outline" size="lg" asChild className="rounded-full px-8 h-12 text-base font-semibold border-border hover:bg-slate-gray/10">
-              <a href="#contact">Get in Touch</a>
-            </Button>
+              </Button>
+            </Link>
+            <Link href="#contact">
+              <Button variant="outline" size="lg" className="rounded-full px-8 h-12 text-base font-semibold border-border hover:bg-slate-gray/10">
+                Get in Touch
+              </Button>
+            </Link>
           </div>
         </motion.div>
       </div>
