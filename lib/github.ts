@@ -24,8 +24,19 @@ export async function getProjects(): Promise<GitHubRepo[]> {
     // Filter and prioritize
     const filteredRepos = repos.filter(repo => repo.description || repo.topics.length > 0);
 
-    // Sort: Priority to specific projects
-    const priorityProjects = ["ft_irc", "minishell", "inception", "transcendence"];
+    // Sort: Priority to specific projects mentioned by user
+    const priorityProjects = [
+      "ft_irc", 
+      "java-localserver", 
+      "graphql", 
+      "forest-prediction", 
+      "crossword", 
+      "clonernews", 
+      "bomberman-dom", 
+      "backtesting-sp500", 
+      "Zone-01-01blog",
+      "minishell"
+    ];
     
     return filteredRepos.sort((a, b) => {
       const aPriority = priorityProjects.includes(a.name.toLowerCase()) ? 1 : 0;

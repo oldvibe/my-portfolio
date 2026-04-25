@@ -31,7 +31,7 @@ export function ProjectsSection() {
   useEffect(() => {
     async function fetchProjects() {
       const data = await getProjects();
-      setProjects(data.slice(0, 6)); // Top 6 projects for the bento grid
+      setProjects(data.slice(0, 10)); // Top 10 projects for the bento grid
       setLoading(false);
     }
     fetchProjects();
